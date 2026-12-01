@@ -641,7 +641,6 @@ brew 'to-staging'
 brew 'trigger-ci'
 brew 'vault'
 cask 'chaosli'
-cask 'dd-auth'
 cask 'ddev'
 
 tap 'derailed/k9s'
