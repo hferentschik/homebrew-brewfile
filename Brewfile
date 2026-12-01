@@ -624,7 +624,6 @@ brew 'dashlane-cli'
 tap 'datadog-labs/pack'
 
 tap 'datadog/tap'
-brew 'devkube'
 brew 'docker-local-dev'
 brew 'fabric-cli'
 brew 'kubectl-analyse'
