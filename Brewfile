@@ -641,11 +641,8 @@ brew 'to-staging'
 brew 'trigger-ci'
 brew 'vault'
 cask 'chaosli'
-cask 'datadog-workspaces'
 cask 'dd-auth'
-cask 'ddd'
 cask 'ddev'
-cask 'last-resort-cli'
 
 tap 'derailed/k9s'
 
