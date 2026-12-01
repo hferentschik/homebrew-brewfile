@@ -648,8 +648,6 @@ cask 'dd-auth'
 cask 'ddcall'
 cask 'ddd'
 cask 'ddev'
-cask 'ddr'
-cask 'git-dd'
 cask 'last-resort-cli'
 cask 'orcactl'
 
