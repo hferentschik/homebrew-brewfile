@@ -171,6 +171,7 @@ brew 'hunspell'
 brew 'hwloc'
 brew 'hyperfine'
 brew 'icu4c@78'
+brew 'icu4c@79'
 brew 'iftop'
 brew 'imagemagick'
 brew 'imath'
@@ -443,6 +444,7 @@ brew 'readline'
 brew 'reattach-to-user-namespace'
 brew 'ripgrep'
 brew 'rlwrap'
+brew 'rpds-py'
 brew 'rtmpdump'
 brew 'rubberband'
 brew 'ruby'
@@ -676,6 +678,7 @@ brew 'graphite'
 
 # Other Homebrew packages
 brew 'azure-cli'
+brew 'multica'
 
 # Other Cask applications
 cask 'tctl-data-converter'
@@ -683,7 +686,7 @@ cask 'tctl-local-auth'
 
 # App Store applications
 mas 'Amazon Kindle (7.58)', id: 302584613
-mas 'Dashlane (6.2632.0)', id: 517914548
+mas 'Dashlane (6.2644.3)', id: 517914548
 mas 'Keynote (14.5)', id: 409183694
 mas 'Magnet (3.0.7)', id: 441258766
 mas 'Numbers (14.5)', id: 409203825
